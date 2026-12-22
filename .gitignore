@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Toleo la kwanza 2.0.5 na OTA"
+git branch -M main
+git remote add origin https://github.com/SangaweJr/MatokeoKiganjani.git
+git push -u origin main
